@@ -1,1 +1,1 @@
-(![](https://github.com/forzamaks/testGuru/blob/main/diagram1.jpg))
+![](https://github.com/forzamaks/testGuru/blob/main/diagram1.jpg)
