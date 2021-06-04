@@ -1,1 +1,1 @@
-![](https://github.com/forzamaks/testGuru/blob/main/Untitled%20Diagram.jpg)
+![](https://github.com/forzamaks/testGuru/blob/main/Untitled%20Diagram1.jpg)
